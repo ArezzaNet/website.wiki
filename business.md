@@ -1,4 +1,4 @@
-_**### # Working Locally and Globally to Create New Opportunities**_
+# _**Working Locally and Globally to Create New Opportunities**_
 
 **Tema **implements projects in small towns, main streets and historic districts that focus on travel, logistics, energy efficiency and water conservation in museums, breweries, vineyards/wineries, hotels and other accommodation venues visited by our travel clients.
 

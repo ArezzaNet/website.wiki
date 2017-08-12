@@ -11,5 +11,5 @@ _**### A Commercial Strategy with Economies of Scale Revenue Based Funding and S
 _**## Projects that Draw on Local History Traditions and Talents**_
 
 ## ### **Know More About Us**
-**tema@arezza.net **Skype** arezza1**
+**tema@arezza.net **skype** arezza1**
 

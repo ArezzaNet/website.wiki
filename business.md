@@ -21,6 +21,6 @@ _**## Benefits to Your Business and Community**_
 
 **A Local Business** is formed to manage travel, energy, water and logistics activities. Funds are managed by a local nonprofit during the transition period estimated at 12-18 months when the new enterprise becomes fully operational. The New Local Enterprise is an attractor for visitors interested in Transport, Energy, Water and other Environment Issues.
   
-## **Tell us About Your Community**
+**### Tell us About Your Community**
 
 **tema@arezza.net  skype arezza1**

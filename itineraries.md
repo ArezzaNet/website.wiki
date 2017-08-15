@@ -10,7 +10,7 @@
  
 **The Rockies centered around Montana, Western South Dakota and Wyoming**
 
-![Deadwood](https://3.bp.blogspot.com/-PqbU65Y-o4w/WYjdKtr78rI/AAAAAAAAGJQ/ezOLTJRlOq0P5Gqo3TyFN4iIaTVduoBzwCLcBGAs/s400/deadwood.jpg)
+![https://3.bp.blogspot.com/-PqbU65Y-o4w/WYjdKtr78rI/AAAAAAAAGJQ/ezOLTJRlOq0P5Gqo3TyFN4iIaTVduoBzwCLcBGAs/s400/deadwood.jpg](https://3.bp.blogspot.com/-PqbU65Y-o4w/WYjdKtr78rI/AAAAAAAAGJQ/ezOLTJRlOq0P5Gqo3TyFN4iIaTVduoBzwCLcBGAs/s400/deadwood.jpg)
 
 [Montana Small Towns & Downtowns](https://arezzanetwork.blogspot.com/2017/02/montana-small-towns-and-downtowns.html)
 

@@ -2,6 +2,6 @@
 
 **## travel ****### services** ### **themes** ### **itineraries** ### **terms**
 
-**## environment** **### energy** ### **logistics** **### water **
+**## environment** **### energy** ### **logistics** **### ### **water**
 
-**The Arezza Network** by **Tema**
+**The Arezza Network** managed by **Tema**

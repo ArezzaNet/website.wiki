@@ -8,11 +8,11 @@
 [Montana small Towns & Downtowns](https://arezzanetwork.blogspot.com/2017/02/montana-small-towns-and-downtowns.html)
 
 **The Lower Midwest, Kansas Oklahoma and Texas**
-Oklahoma City  [Texas Small Towns](https://arezzanetwork.blogspot.com/2017/05/texas-small-towns-dallas-fort-worth.html)  Rockies and Texas Trails  Texas Hill Country Small Towns  Dallas and Fort Worth Area Small Towns
+[Oklahoma City](https://arezzanetwork.blogspot.com/2017/02/discover-oklahoma-city.html)  [Texas Small Towns](https://arezzanetwork.blogspot.com/2017/05/texas-small-towns-dallas-fort-worth.html)  Rockies and Texas Trails  Texas Hill Country Small Towns  Dallas and Fort Worth Area Small Towns
 
 **The Mid-Atlantic Maryland, West and Northern Virginia Delaware Pennsylvania**
 Philadelphia Delaware Valley  Food Wine Ale Walk & Bike Trails  [The Lehigh Valley](https://arezzanetwork.blogspot.com/2016/04/lehigh-valley-pa-historic-towns-and.html)
-[Richmond and Manassas VA](https://arezzanetwork.blogspot.com/2016/08/richmond-manassas-and-fredericksburg.html)  Mid-Atlantic Destinations  [Delaware River Towns](https://arezzanetwork.blogspot.com/2017/04/delaware-river-and-county-towns-travel.html)
+[Richmond and Manassas VA](https://arezzanetwork.blogspot.com/2016/08/richmond-manassas-and-fredericksburg.html)  [Mid-Atlantic Destinations](https://arezzanetwork.blogspot.com/2017/02/mid-atlantic-destinations.html)  [Delaware River Towns](https://arezzanetwork.blogspot.com/2017/04/delaware-river-and-county-towns-travel.html)
 [Lehigh Valley Historic Towns](http://arezzanetwork.blogspot.com/2016/04/lehigh-valley-pa-historic-towns-and.html)  [Brandywine Valley Main Streets](https://arezzanetwork.blogspot.com/2017/02/main-streets-of-brandywine-valley.html)
 [Colonial & Industrial Revolution Museum](https://arezzanetwork.blogspot.com/2017/06/colonial-america-industrial-revolution.html)  [Hershey & Harrisburg PA](https://arezzanetwork.blogspot.com/2015/08/hershey-harrisburg-and-susquehanna.html)
 

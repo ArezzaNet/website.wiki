@@ -1,4 +1,4 @@
-__### _**Locally Managed Travel Services**_
+_**Locally Managed Travel Services**_
 
 **Turnkey Personalized Travel** services for families, extended families, theme groups and business travelers that focus on: historical tourism, environment friendly destinations and vacations, architectural and study tours, food wine and brew itineraries, professional enrichment, training and wellness programs.
 

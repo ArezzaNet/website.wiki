@@ -9,5 +9,7 @@ Silver Spring, MD 20910
 
 **tema@arezza.net  skype arezza1  t 240.338.6630**
 
+![US EPA Map](https://1.bp.blogspot.com/-XeiTJ4WX_i8/WYcitkv_08I/AAAAAAAAGIY/pWUBY4svWm4r3MR9ERalNS_pRDKtByATwCLcBGAs/s400/USA%2BMap.gif)
+
 
 _**Specializing in Small Town Main Streets and Historic Districts across America**_ 

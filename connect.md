@@ -6,8 +6,4 @@ Silver Spring, MD 20910
 
 **tema@arezza.net  skype arezza1  t 240.338.6630**
 
-facebook   google+   twitter   linkedIn 
-
-blog I Wanna Tell You A Story
-
 _**Specializing in Small Town Main Streets and Historic Districts across America**_ 

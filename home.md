@@ -6,6 +6,8 @@
  
 _**A Commercial Strategy with Economies of Scale Revenue Based Funding and Sharing**_
 
+![Harrisburg and the Susquehanna River](https://2.bp.blogspot.com/-oI05qJRn99o/WKMEOrHP6-I/AAAAAAAAE7Q/7Tt7OEOkQFsMPms1Jy9MSrhdxb5BdvGUgCLcB/s400/City%2BSkyline%2B-%2BAerial%2Bof%2BSenators%2BBallpark%2B-VisitHersheyHarrisburg.jpg)
+
 **Mission** create new sustainable wealth and economic opportunities by: improving local knowledge and expertise, ensuring accountability and responsibility by participants, educating clients about our communities to ensure respect for local values and traditions, utilizing market forces to achieve economies of scale and purchasing power, developing markets for products and services, focusing on sustainable projects in travel, energy efficiency and water conservation, generating capital resources for small enterprises, and partnering with local government and nonprofits to reach into a community.
 
 _**Projects that Draw on Local History Traditions and Talents**_

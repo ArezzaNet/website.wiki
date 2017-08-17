@@ -10,6 +10,8 @@ _**A Commercial Strategy with Economies of Scale Revenue Based Funding and Shari
 
 **Mission** create new sustainable wealth and economic opportunities by: improving local knowledge and expertise, ensuring accountability and responsibility by participants, educating clients about our communities to ensure respect for local values and traditions, utilizing market forces to achieve economies of scale and purchasing power, developing markets for products and services, focusing on sustainable projects in travel, energy efficiency and water conservation, generating capital resources for small enterprises, and partnering with local government and nonprofits to reach into a community.
 
+![Poughkeepsie NY](https://2.bp.blogspot.com/-11VKLKG_wzE/WCoWCJIUUwI/AAAAAAAAEvM/L2Qki1Ctl_kLVaC6cWj9H4kkbK2f7desgCLcB/s400/Poughkeepsie%252C%2BNY.jpg)
+
 _**Projects that Draw on Local History Traditions and Talents**_
 
 **Know More About Us**

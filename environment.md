@@ -1,3 +1,4 @@
+![](https://pbs.twimg.com/profile_images/570936206670569472/QbL8Zlor_bigger.jpeg )
 ### _**Creating Self-Sufficient Communities**_
 
 **Off-grid Neighborhoods** with renewable energy capabilities, water management and waste-to-resource systems generate surplus energy, water and food that enable self-reliant and resilient neighborhoods in your community.

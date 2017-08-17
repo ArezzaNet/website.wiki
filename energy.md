@@ -8,6 +8,8 @@ _**ESAs are the Energy Efficiency Equivalent of a Power Purchase Agreement**_
 
 **Energy Service Companies** – ESCos - provide designs and implementation solutions for energy savings projects, retrofitting, energy conservation, outsourcing, power generation and supply.
 
+![High Tech Buildings](https://4.bp.blogspot.com/-kMwruZ9uVgQ/WYjdeg7MlWI/AAAAAAAAGJY/qZO65M0kfmcFtRD1r55geVxQY4l4SbbbgCLcBGAs/s400/eco%2Bbuilding.jpg)
+
 **Energy Savings Performance Contracts** - ESPCs - accelerate investment in cost effective energy conservation measures without up-front capital costs. ESPCs are partnerships between a property owner/operator and an ESCo which conducts a comprehensive energy audit to identify improvements to save energy, designs and constructs the project as well as arranges the necessary financing.
  
 _**An ESCO Guarantees the Improvements that Generate Energy Cost Savings**_
@@ -24,6 +26,8 @@ _**Energy Management for Small and Medium-sized Commercial Buildings**_
 
 **Small and Medium-sized Commercial Buildings** account for 95 percent of building stock and consume half the energy in a sector of the economy responsible for 20 percent of the total energy consumption. Owners of smaller buildings are often unaware of the amount of energy wasted and the opportunity for savings that building automation systems provide. This sector hasn’t BAS for the following reasons: the high cost of tailoring software and acquiring hardware components is beyond the reach of most small- and medium-sized properties; the owner is not always the tenant that pays the utility bill, hence limited incentive to invest in the building’s energy efficiency.
 
+![Building Loads](https://2.bp.blogspot.com/-89ezBQXzkpU/WByRp6foSDI/AAAAAAAAEq8/_pWkv_yvKPAAW1JfF--oeIgyxTXFQMf1gCLcB/s400/targeted%2Bloads%2Bshare.png)
+
 **Building Leases** spell out how energy costs are divided between tenants and owners. Often, these leases are not structured in a way that promotes energy savings. Tenants have no incentive to save energy in their leased premises because energy costs are based on tenant square footage. Building owners have no incentive to invest in energy efficiency because the operating expenses are passed onto tenants.
  
 **Green Leases** promote energy efficiency by creating lease structures which equitably align the costs and benefits of efficiency investments between building owners and tenants.
@@ -39,6 +43,8 @@ _**Innovative Solutions for Your Neighborhood and Business**_
 **Digital Metering and Smart Grids** smart meters enable two-way communication between the meter and the central system; unlike home energy monitors, smart meters can gather data for remote reporting. With the inception of electricity deregulation and market-driven pricing, utilities have been looking for a means to match consumption with generation.
 
 **Smart meters** provide a way of measuring site-specific information, allowing utility companies to introduce different prices for consumption based on the time of day and the season.
+
+![Electric Meter](https://4.bp.blogspot.com/-3FlHeuD5j_0/WRnMGuaOB0I/AAAAAAAAFYg/OZ8R9nV5eS46g4VyRPeNOZc1U8s6uqWuwCLcB/s400/Gas%2Bmeter.jpg)
 
 **Sub-meters** identify best practices to reduce energy and water consumption in a building allowing owners, property managers, condominium or homeowners associations to bill tenants for measured utility usage via individual water, gas and electric meters. Water Sub-meters promote conservation and help offset maintenance costs.
 

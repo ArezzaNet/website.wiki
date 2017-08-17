@@ -1,3 +1,4 @@
+![](https://pbs.twimg.com/profile_images/570936206670569472/QbL8Zlor_bigger.jpeg )
 ### _**Saving Energy on Main Street and in Historic Districts**_
 
 **Energy Service Companies Savings Performance Contracts ESA Payments and ESCO Guarantees**

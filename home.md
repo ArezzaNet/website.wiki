@@ -1,4 +1,5 @@
-### **_Local Knowledge Global Reach_**
+![logo](https://pbs.twimg.com/profile_images/570936206670569472/QbL8Zlor_bigger.jpeg)
+### _**Local Knowledge Global Reach**_
 
 **Arezza** develops and funds economic development projects in collaboration with local partners in the areas of sustainable tourism, energy efficiency and water conservation. The word is from the dialect for a fisherman casting a net over places and people working together; it translates into Italian as rete, the word for network.
 

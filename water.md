@@ -1,3 +1,4 @@
+![](https://pbs.twimg.com/profile_images/570936206670569472/QbL8Zlor_bigger.jpeg )
 ### _**Managing Water Resources in Resilient Communities**_
 
 **Urban Flooding** many small towns lose drinking water because of aging pipes, in addition, asphalt and concrete prevent rainwater from soaking into the ground. The solution to inadequate storm water and drinking water management: green infrastructure like green roof, walls rain gardens and bios wales.

@@ -1,3 +1,4 @@
+![](https://pbs.twimg.com/profile_images/570936206670569472/QbL8Zlor_bigger.jpeg )
 ### _**For Friends & Family Theme Groups and Business Travelers**_
 
 **Itineraries** designed for families, theme groups, government and nonprofit experts, business buyers and sellers as well as travel agents and tour operators in key regions of the United States with a focus on:

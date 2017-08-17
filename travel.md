@@ -1,3 +1,4 @@
+![](https://pbs.twimg.com/profile_images/570936206670569472/QbL8Zlor_bigger.jpeg )
 ### **_Family Vacations Groups Travel and Business Trips_**
 
 **As an American** who has lived, studied and worked in countries around the world, I feel it is important that visitors to the United States experience a full range of opportunities, from our nation's capital, to the large ethnic cities of the East Coast and Midwest, Southern hospitality, as well as American Diversity, Western and Native Heritage. I am especially interested in showing off our various cuisines, wineries and breweries and achievements in our communities, ranging from land conservation management, to renewable energy, local public transit initiatives, water resources management and especially America’s unique entrepreneurial spirit. _John Leboffe_

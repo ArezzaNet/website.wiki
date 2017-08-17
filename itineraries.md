@@ -7,16 +7,20 @@
 [Saint Louis MO](https://arezzanetwork.blogspot.com/2017/01/st-louis-missouri-brews-blues-baseball.html)  [Alton IL](https://arezzanetwork.blogspot.com/2016/08/alton-illinois-and-great-rivers-region.html)  [Galena IL](https://arezzanetwork.blogspot.com/2017/02/the-galena-illinois-historic-district.html)  [Red Wing MN](https://arezzanetwork.blogspot.com/2017/02/red-wing-and-river-towns-of-minnesota.html)
   [La Crosse WI](https://arezzanetwork.blogspot.com/2017/04/a-la-crosse-wisconsin-travel-itinerary.html)
 [The Driftless Area](https://arezzanetwork.blogspot.com/2017/03/travel-in-driftless-area-of-wisconsin.html  )  [Upper Mississippi River Towns](https://arezzanetwork.blogspot.com/2017/03/ohio-and-upper-mississippi-river-towns.html)
+
 ![Red Wing Mn](https://3.bp.blogspot.com/-_uj_QTINNXE/WJ3mjZdUwXI/AAAAAAAAE3g/MuY5NyXWUGo6ifN3A2R-PcB9c2IDlFi_ACLcB/s400/Red%2BWing%2BMN.jpg)  
  
 **The Rockies centered around Montana, Western South Dakota and Wyoming**
 
-![https://3.bp.blogspot.com/-PqbU65Y-o4w/WYjdKtr78rI/AAAAAAAAGJQ/ezOLTJRlOq0P5Gqo3TyFN4iIaTVduoBzwCLcBGAs/s400/deadwood.jpg](https://3.bp.blogspot.com/-PqbU65Y-o4w/WYjdKtr78rI/AAAAAAAAGJQ/ezOLTJRlOq0P5Gqo3TyFN4iIaTVduoBzwCLcBGAs/s400/deadwood.jpg)
-
 [Montana Small Towns & Downtowns](https://arezzanetwork.blogspot.com/2017/02/montana-small-towns-and-downtowns.html)
 
+![Deadwood](https://3.bp.blogspot.com/-PqbU65Y-o4w/WYjdKtr78rI/AAAAAAAAGJQ/ezOLTJRlOq0P5Gqo3TyFN4iIaTVduoBzwCLcBGAs/s400/deadwood.jpg)
+
 **The Lower Midwest, Kansas Oklahoma and Texas**
+
 [Oklahoma City](https://arezzanetwork.blogspot.com/2017/02/discover-oklahoma-city.html)  [Texas Small Towns](https://arezzanetwork.blogspot.com/2017/05/texas-small-towns-dallas-fort-worth.html)  Rockies and Texas Trails  Texas Hill Country Small Towns  Dallas and Fort Worth Area Small Towns
+
+![Oklahoma city](https://1.bp.blogspot.com/-FAK3dfia5qE/WFxLZSByLVI/AAAAAAAAE0c/X_YOqxbOjlIsH8PC6ido52Y9lHa9KUO7gCEw/s400/Bricktown.jpg)
 
 **The Mid-Atlantic Maryland, West and Northern Virginia Delaware Pennsylvania**
 Philadelphia Delaware Valley  Food Wine Ale Walk & Bike Trails  [The Lehigh Valley](https://arezzanetwork.blogspot.com/2016/04/lehigh-valley-pa-historic-towns-and.html)
@@ -24,11 +28,15 @@ Philadelphia Delaware Valley  Food Wine Ale Walk & Bike Trails  [The Lehigh Vall
 [Lehigh Valley Historic Towns](http://arezzanetwork.blogspot.com/2016/04/lehigh-valley-pa-historic-towns-and.html)  [Brandywine Valley Main Streets](https://arezzanetwork.blogspot.com/2017/02/main-streets-of-brandywine-valley.html)
 [Colonial & Industrial Revolution Museum](https://arezzanetwork.blogspot.com/2017/06/colonial-america-industrial-revolution.html)  [Hershey & Harrisburg PA](https://arezzanetwork.blogspot.com/2015/08/hershey-harrisburg-and-susquehanna.html)
 
+![Phila Historic Property](https://3.bp.blogspot.com/-hAezuj1au9g/WWumXkaLo6I/AAAAAAAAGGk/-Z8L1XZZVPYF9Zw7-Me-WHQwgf18RkU7ACLcBGAs/s400/Dock-street-Brewery-J.Fusco-900VP.jpg)
+
 **Rail Water and Regional Tours**
 
 [Riding the Empire Builder](https://arezzanetwork.blogspot.com/2017/04/riding-empire-builder-train-from.html)  River and Coastal Itineraries [South Atlantic Gulf Coast and Mississippi River Trails](https://arezzanetwork.blogspot.com/2016/09/southern-towns-itinerary-journey-along.html)
 Travel the USA from the Atlantic to the Pacific Coast
 Mississippi River Towns and Trails
+
+![Missouri River Crossing](https://2.bp.blogspot.com/-qr4BuLkh_lY/WXTFnkP7VfI/AAAAAAAAGHI/EkP4a1ciVtYeT0seTIX1LT13yarlVjViwCLcBGAs/s400/MissouriRiver.jpg)
 
 **The best way to travel is in the company of people who live and work in the places you visit**. So, if you are planning a vacation or business trip, reach out for a no obligation travel itinerary.
  

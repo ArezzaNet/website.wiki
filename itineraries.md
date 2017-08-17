@@ -12,18 +12,18 @@
  
 **The Rockies centered around Montana, Western South Dakota and Wyoming**
 
-[Montana Small Towns & Downtowns](https://arezzanetwork.blogspot.com/2017/02/montana-small-towns-and-downtowns.html)
+[Montana Small Towns & Downtowns](https://arezzanetwork.blogspot.com/2017/02/montana-small-towns-and-downtowns.html)  [Rocky Mountain Trails](https://arezzanetwork.blogspot.com/2016/03/rocky-mountain-states-travel-itinerary.html)
 
 ![Deadwood](https://3.bp.blogspot.com/-PqbU65Y-o4w/WYjdKtr78rI/AAAAAAAAGJQ/ezOLTJRlOq0P5Gqo3TyFN4iIaTVduoBzwCLcBGAs/s400/deadwood.jpg)
 
 **The Lower Midwest, Kansas Oklahoma and Texas**
 
-[Oklahoma City](https://arezzanetwork.blogspot.com/2017/02/discover-oklahoma-city.html)  [Texas Small Towns](https://arezzanetwork.blogspot.com/2017/05/texas-small-towns-dallas-fort-worth.html)  Rockies and Texas Trails  Texas Hill Country Small Towns  Dallas and Fort Worth Area Small Towns
+[Oklahoma City](https://arezzanetwork.blogspot.com/2017/02/discover-oklahoma-city.html)  [Texas Small Towns](https://arezzanetwork.blogspot.com/2017/05/texas-small-towns-dallas-fort-worth.html)  [Texas Hill Country Small Towns](https://arezzanetwork.blogspot.com/2016/12/texas-hill-country-small-towns-between.html )
 
 ![Oklahoma city](https://1.bp.blogspot.com/-FAK3dfia5qE/WFxLZSByLVI/AAAAAAAAE0c/X_YOqxbOjlIsH8PC6ido52Y9lHa9KUO7gCEw/s400/Bricktown.jpg)
 
 **The Mid-Atlantic Maryland, West and Northern Virginia Delaware Pennsylvania**
-Philadelphia Delaware Valley  Food Wine Ale Walk & Bike Trails  [The Lehigh Valley](https://arezzanetwork.blogspot.com/2016/04/lehigh-valley-pa-historic-towns-and.html)
+[Philadelphia Delaware Valley](https://arezzanetwork.blogspot.com/2017/07/philadelphia-and-delaware-river-valley.html)  [Food Wine Ale Walk & Bike Trails](https://arezzanetwork.blogspot.com/2017/06/food-wine-ale-walk-and-bike-trails-in.html)  [The Lehigh Valley](https://arezzanetwork.blogspot.com/2016/04/lehigh-valley-pa-historic-towns-and.html)
 [Richmond and Manassas VA](https://arezzanetwork.blogspot.com/2016/08/richmond-manassas-and-fredericksburg.html)  [Mid-Atlantic Destinations](https://arezzanetwork.blogspot.com/2017/02/mid-atlantic-destinations.html)  [Delaware River Towns](https://arezzanetwork.blogspot.com/2017/04/delaware-river-and-county-towns-travel.html)
 [Lehigh Valley Historic Towns](http://arezzanetwork.blogspot.com/2016/04/lehigh-valley-pa-historic-towns-and.html)  [Brandywine Valley Main Streets](https://arezzanetwork.blogspot.com/2017/02/main-streets-of-brandywine-valley.html)
 [Colonial & Industrial Revolution Museum](https://arezzanetwork.blogspot.com/2017/06/colonial-america-industrial-revolution.html)  [Hershey & Harrisburg PA](https://arezzanetwork.blogspot.com/2015/08/hershey-harrisburg-and-susquehanna.html)
@@ -32,9 +32,9 @@ Philadelphia Delaware Valley  Food Wine Ale Walk & Bike Trails  [The Lehigh Vall
 
 **Rail Water and Regional Tours**
 
-[Riding the Empire Builder](https://arezzanetwork.blogspot.com/2017/04/riding-empire-builder-train-from.html)  River and Coastal Itineraries [South Atlantic Gulf Coast and Mississippi River Trails](https://arezzanetwork.blogspot.com/2016/09/southern-towns-itinerary-journey-along.html)
-Travel the USA from the Atlantic to the Pacific Coast
-Mississippi River Towns and Trails
+[Riding the Empire Builder](https://arezzanetwork.blogspot.com/2017/04/riding-empire-builder-train-from.html)  [River and Coastal Itineraries](https://arezzanetwork.blogspot.com/2016/09/american-river-coastal-and-lake-travel.html) [South Atlantic Gulf Coast and Mississippi River Trails](https://arezzanetwork.blogspot.com/2016/09/southern-towns-itinerary-journey-along.html)
+[Travel the USA from the Atlantic to the Pacific Coast](https://arezzanetwork.blogspot.com/2017/03/travel-usa-from-atlantic-to-pacific.html)
+[Mississippi River Towns and Trails](https://arezzanetwork.blogspot.com/2016/01/mississippi-river-trails-usa-travel.html)
 
 ![Missouri River Crossing](https://2.bp.blogspot.com/-qr4BuLkh_lY/WXTFnkP7VfI/AAAAAAAAGHI/EkP4a1ciVtYeT0seTIX1LT13yarlVjViwCLcBGAs/s400/MissouriRiver.jpg)
 

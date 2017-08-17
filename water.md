@@ -7,6 +7,8 @@ _**Aging Pipes and Outdated Systems Waste 14 percent of Daily Water Consumption*
 
 **Water Losses** from aging infrastructure and faulty metering lead to lost revenue for utilities and higher rates for water users. Also, increasing demand, maintenance and energy costs are responsible for a 90% increase in utility rates. This trend can be countered by best management practices BMP that include state-of-the-art audits, leak detection monitoring, targeted repairs and upgrades, pressure management, and better metering technologies.
 
+![Spearfish Falls](https://4.bp.blogspot.com/-qKw_MVv2R5E/WXTGZ-1VVSI/AAAAAAAAGHQ/-UFwBJR0ORw51LklUvcn8LMnc_VejBwJACLcBGAs/s400/SpearfishFalls.jpg)
+
 _**Cost-effective Solutions for Homes Neighborhoods and Business**_
 
 **Your Home** may be affected by water or sewage backup, basement seepage and flooding in your yard. A Full-Service Strategy comprises yard landscaping to manage storm water and increase property values. Coordinated Improvements are carried out by experts in landscaping, paving, plumbing, sewer and foundation repairs, waterproofing, gutters and downspouts.
@@ -17,9 +19,13 @@ _**Cost-effective Solutions for Homes Neighborhoods and Business**_
 
 **Storm Water Management** water is stored and then taken up by the plants from where it is returned to the atmosphere through transpiration and evaporation. Green roofs retain up to 90% of precipitation in the summer and 40% in winter, in the process moderating water temperature.
 
+![Water](https://2.bp.blogspot.com/-CVYLbNkXVCM/WXemVdCQz2I/AAAAAAAAGHw/K0lNYFnzrqsEnlefTRkq3Q3nhvDBOs60QCLcBGAs/s400/Water%2BResources.jpg)
+
 _**Green Roofs Reduce and Delay Storm Water Runoff Decreasing Stress on Sewer Systems**_
 
 **Temperature Moderation** effects reduce demand on power plants, and potentially decrease the amount of CO2 and other polluting by-products being released into the air. Other green roof functions and uses include community gardens, commercial and recreational space.
+
+![](https://4.bp.blogspot.com/-fhzhjYSuxKQ/WXTF2rZAb7I/AAAAAAAAGHM/aXvTKSVBr_4I9Wn8KNeIaieTSLVUO_4FwCLcBGAs/s400/Roughlock%2BFalls.jpg )
 
 _**Innovative Solutions for Your Home Neighborhood and Business**_
 

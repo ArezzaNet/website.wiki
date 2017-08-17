@@ -10,6 +10,8 @@ _**Payments**_
 **Tema** makes payments to providers at cost, with no mark-ups, for booking accommodations, sightseeing and other event entry fees, airline and intercity train service as well as lunches and dinners. Alternatively, the client can make the payments with Tema’s instructions.
  
 **A Trip Planning Fee** is due and payable at the time the client agrees to utilize Tema’s services to organize and plan the client’s business travel and/or vacation.
+
+![Phila View](https://3.bp.blogspot.com/-W5S-flg-BhI/WWuhQg_coTI/AAAAAAAAGGE/Baqnj5vDUzsl2sXVkYg7TVl4en7rSGzqACLcBGAs/s400/Phila%2BSkyline-Schuylkill%2BRiver.jpg)
  
 **_To Get Started Please Advise Number of Persons Traveling, Trip Dates and Locations_**
  

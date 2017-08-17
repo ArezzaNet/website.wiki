@@ -2,7 +2,9 @@
 
 **Off-grid Neighborhoods** with renewable energy capabilities, water management and waste-to-resource systems generate surplus energy, water and food that enable self-reliant and resilient neighborhoods in your community.
 
-**Self-sufficient Neighborhoods** with indoor vegetable, outdoor seasonal gardens and high-tech vertical farms and composted household waste generate their own energy from using a mixture of geothermal, solar, solar thermal, wind, and biomass distributed by a smart grid as well as a biogas plant will turn any non-compostable household waste into power and water. 
+**Self-sufficient Neighborhoods** with indoor vegetable, outdoor seasonal gardens and high-tech vertical farms and composted household waste generate their own energy from using a mixture of geothermal, solar, solar thermal, wind, and biomass distributed by a smart grid as well as a biogas plant will turn any non-compostable household waste into power and water.
+
+![Hudson river View](https://3.bp.blogspot.com/-WKhKnQtDRgE/V8_8rDeiyUI/AAAAAAAAEYI/fxXC17vWQ2sIQfzzgIckA4CpUNZMBAz8QCLcB/s400/Downtown%2BNewburgh.jpg) 
 
 _**Food Production Energy Efficiency and Resilient Neighborhoods**_
 
@@ -11,6 +13,8 @@ _**Food Production Energy Efficiency and Resilient Neighborhoods**_
 **Combined Heat and Power** involves the recovery of otherwise-wasted thermal energy to produce useful thermal energy or electricity, configured either as a topping or bottoming cycle. It is a form of distributed generation, which is located at or near the energy-consuming facility, whereas conventional generation takes place in large centrally-located power plants. CHP’s inherent higher efficiency and elimination of transmission and distribution losses from the central power plant results in reduced primary energy use and lower greenhouse gas (GHG) emissions.
  
 **CHP** can be utilized in a variety of applications that have significant electric and thermal loads. Eighty-eight percent of existing CHP capacity is found in industrial applications, providing electricity and steam to energy-intensive industries such as chemicals, paper, refining, food processing, and metals manufacturing. CHP in commercial and institutional applications is currently 12 percent of existing capacity, providing electricity, steam, and hot water to hospitals, schools, university campuses, hotels, nursing homes, office buildings and apartment complexes.
+
+![Galena Ill](https://3.bp.blogspot.com/-jryS4tGFeGQ/WKzCSAAK0WI/AAAAAAAAFEw/XIoK4_SiVcIxCMJtV1sRh25S3-ULB7oKgCLcB/s400/Main%2BStreet%2BGalena.jpg)
  
 **Benefits to Your Community** CHP reduces emissions of GHGs and other air pollutants by as much as 40 percent or more. It consumes essentially zero water resources in generating electricity and offers a low-cost approach to adding new electricity generation capacity. On-site electric generation reduces grid congestion and improves the reliability of the electricity distribution system and defers the need for investments in new central generating plants, transmission and distribution infrastructure, helping to minimize increases in electricity costs.
  
@@ -29,6 +33,8 @@ _**District Energy Networks Employment and Environmental Benefits**_
 **Employment Benefits** are achieved with robust training programs designed to turn over management and operations of the plant to local personnel.
  
 **Environmental Benefits** cogeneration reduces emissions of GHGs and other air pollutants by as much as 40 percent or more. It consumes essentially zero water resources in generating electricity and offers a low-cost approach to adding new electricity generation capacity.
+
+![downtown development](https://4.bp.blogspot.com/-0a78fxwWQaI/WBSv_8vp0BI/AAAAAAAAEo4/kQx8kC3o8cwK5r7IbMZUHdxScwBAofyIQCLcB/s400/downtown%2Bsilver%2Bspring%2Bmaryland.jpeg)
   
 _**Energy Management Open Source Software for Small and Medium-sized Commercial Buildings**_
 

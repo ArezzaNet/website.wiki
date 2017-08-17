@@ -1,3 +1,4 @@
+![](https://pbs.twimg.com/profile_images/570936206670569472/QbL8Zlor_bigger.jpeg )
 ### _**Travel Terms Conditions & Payments**_
 
 **Cancellation Policy** you may cancel your accommodations and ground services reservations without penalty at any time prior to trip start. In the event of cancellation, the planning fee is reimbursed; however, all information, contacts, accommodations and other service providers cannot be utilized directly or indirectly by you for purposes of your trip.

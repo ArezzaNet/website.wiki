@@ -19,3 +19,4 @@ _**Projects that Draw on Local History Traditions and Talents**_
 
 **tema@arezza.net **skype** arezza1**
 
+google-site-verification: google9ad82163be73d05a.html 
